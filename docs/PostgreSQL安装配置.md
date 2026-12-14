@@ -8,7 +8,7 @@
 
 ```shell
 echo '
-export PG_HOME=/usr/local/pgsql-18
+export PG_HOME=/usr/local/pgsql-19
 export PGDATA=$PG_HOME/data
 export LD_LIBRARY_PATH=$PG_HOME/lib
 export MANPATH=$PG_HOME/share/man:$MANPATH
@@ -36,8 +36,8 @@ sudo apt install -y flex bison perl libperl-dev libedit-dev libreadline8t64 libr
 1.进入源码目录配置
 
 ```shell
-tar -zxf /shares/postgresql-18.*.tar.gz -C ~ && 
-cd ~/postgresql-18.* && 
+tar -zxf /shares/postgresql-19.*.tar.gz -C ~ && 
+cd ~/postgresql-19.* && 
 mkdir build_dir && cd $_ && 
 ../configure \
 --prefix=$PG_HOME \

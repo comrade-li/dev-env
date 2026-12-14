@@ -395,7 +395,7 @@ Pin-Priority: 1000' | sudo tee /etc/apt/preferences.d/mozilla
 ```shell
 sudo apt purge -y firefox-esr && 
 sudo apt autoremove --purge -y && 
-sudo rm -rf ~/.face ~/.face.icon ~/.mozilla ~/.cache/mozilla ~/.bash_history ~/.config/evolution ~/.cache/evolution ~/.local/share/evolution /usr/share/applications/vim.desktop /usr/share/applications/ocaml.desktop && 
+sudo rm -rf ~/.face ~/.face.icon ~/.mozilla ~/.config/mozilla ~/.cache/mozilla ~/.bash_history ~/.config/evolution ~/.cache/evolution ~/.local/share/evolution /usr/share/applications/vim.desktop /usr/share/applications/ocaml.desktop && 
 sudo apt update && 
 sudo apt install -y firefox
 ```
